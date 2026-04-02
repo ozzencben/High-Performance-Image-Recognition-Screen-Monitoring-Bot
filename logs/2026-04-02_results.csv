@@ -1,0 +1,6 @@
+Time,Hot_Item,Winner_Item,Is_Match
+11:13:05,chicken,res_pepper,False
+11:13:35,pepper,res_pepper,True
+11:14:35,tomato,res_goat,False
+11:15:04,fish,res_carrot,False
+11:15:35,carrot,res_shrimp,False
